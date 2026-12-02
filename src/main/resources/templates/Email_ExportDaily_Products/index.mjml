@@ -18,10 +18,10 @@
         <mj-section background-color="#0B1234" padding="24px 0">
             <mj-column>
                 <mj-text align="center" color="#ffffff" font-size="18px" font-weight="700">
-                    IDPAY · Esportazione Prodotti
+                    PARI · Esportazione Prodotti
                 </mj-text>
                 <mj-text align="center" color="#9CA3AF" font-size="12px">
-                    ${initiativeName!'IDPAY'} · ${orgName!''} · ${exportDate!''}
+                    ${initiativeName!'PARI'} · ${orgName!''} · ${exportDate!''}
                 </mj-text>
             </mj-column>
         </mj-section>
